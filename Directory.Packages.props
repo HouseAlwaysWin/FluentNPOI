@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <!-- Core runtime dependencies -->
-    <PackageVersion Include="NPOI" Version="2.8.1" />
+    <PackageVersion Include="NPOI" Version="2.8.2" />
     <PackageVersion Include="Microsoft.CSharp" Version="4.7.0" />
 
     <!-- Extension module dependencies -->
@@ -15,7 +15,7 @@
     <PackageVersion Include="ScottPlot" Version="5.1.59" />
     <PackageVersion Include="ExcelDataReader" Version="3.9.0" />
     <PackageVersion Include="ExcelDataReader.DataSet" Version="3.9.0" />
-    <PackageVersion Include="System.Text.Encoding.CodePages" Version="11.0.0" />
+    <PackageVersion Include="System.Text.Encoding.CodePages" Version="11.0.1" />
 
     <!-- Test dependencies -->
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
